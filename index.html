@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- =====================================================
+         Core metadata for accessibility, SEO, and sharing
+         ===================================================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Saie Studio is a polished one-page beauty product showcase inspired by clean makeup branding. The page includes a multimedia experience, self-validating form, self-correcting quiz, SEO features, and accessibility best practices.">
+    <meta name="keywords" content="Saie Studio, clean beauty, makeup showcase, dewy makeup, beauty website, cosmetic retail">
+    <meta name="author" content="Student project concept">
+    <meta property="og:title" content="Saie Studio | Clean Beauty Essentials">
+    <meta property="og:description" content="A refined one-page beauty showcase with premium styling, multimedia, form validation, and interactive content.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/hero-detail.jpg">
+    <title>Saie Studio | Clean Beauty Essentials</title>
+
+    <!-- =====================================================
+         Favicon and stylesheet
+         ===================================================== -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- =====================================================
+         Keyboard accessibility skip link
+         ===================================================== -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- =====================================================
+         Site header and navigation
+         ===================================================== -->
+    <header class="site-header" id="top">
+        <div class="container nav-wrap">
+            <a class="brand" href="#hero" aria-label="Saie Studio homepage">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span class="brand-text">Saie Studio</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open navigation menu">
+                Menu
+            </button>
+
+            <nav class="main-nav" id="site-menu" aria-label="Primary navigation">
+                <ul>
+                    <li><a href="#story">Story</a></li>
+                    <li><a href="#essentials">Essentials</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#discover">Discover</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =====================================================
+         Main page content
+         ===================================================== -->
+    <main id="main-content">
+        <!-- =================================================
+             Hero section
+             ================================================= -->
+        <section class="hero section" id="hero" aria-labelledby="hero-heading">
+            <div class="container hero-grid">
+                <article class="hero-copy panel">
+                    <p class="eyebrow">Glow-first beauty for modern routines</p>
+                    <h1 id="hero-heading">A Saie-inspired online beauty showcase with a more elegant editorial finish.</h1>
+                    <p class="lead">Saie Studio translates clean beauty branding into a soft, premium, one-page website. The design focuses on clear hierarchy, luxurious whitespace, balanced contrast, and interactive features that make the user journey feel polished and intuitive.</p>
+
+                    <div class="feature-pills" aria-label="Key page highlights">
+                        <span>Skin-first design</span>
+                        <span>Soft luxury palette</span>
+                        <span>Interactive beauty journey</span>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#essentials">Explore essentials</a>
+                        <a class="button button-secondary" href="#discover">Take the quiz</a>
+                    </div>
+
+                    <!-- Progress element used as an HTML5 interactive feature -->
+                    <div class="progress-card" aria-label="Customer beauty preference summary">
+                        <div class="progress-copy">
+                            <h2>Glow confidence</h2>
+                            <p>Visitors consistently respond best to lightweight formulas, radiant skin textures, and clean presentation.</p>
+                        </div>
+                        <label for="glow-progress">Routine match rate</label>
+                        <progress id="glow-progress" value="92" max="100">92%</progress>
+                        <span class="progress-value">92% routine match</span>
+                    </div>
+                </article>
+
+                <figure class="hero-figure panel">
+                    <img src="images/hero-detail.jpg" alt="Editorial beauty arrangement with makeup products, neutral paper backdrops, and soft pink styling.">
+                    <figcaption>Soft editorial product styling with warm blush tones and premium visual balance.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- =================================================
+             Story section with first-letter and columns
+             ================================================= -->
+        <section class="story section" id="story" aria-labelledby="story-heading">
+            <div class="container story-grid">
+                <article class="section-copy panel">
+                    <p class="section-tag">Brand story</p>
+                    <h2 id="story-heading">Minimal, dewy, and confidently modern.</h2>
+                    <p class="dropcap">Saie-inspired design stands out because it feels clean without being cold. This concept builds on that strength by combining premium imagery, strong spacing, and friendly product language to create a more polished and more professional beauty website experience.</p>
+
+                    <div class="columns-text">
+                        <p>The page is designed for users who want speed, beauty, and clarity at the same time. Sections are separated with generous margins, soft card surfaces, and highly readable copy so that customers can scan quickly without losing the luxurious feel of the brand.</p>
+                        <p>The visual identity uses blush, cream, rose, and espresso tones to create contrast while keeping the atmosphere warm. Typography mixes an elegant serif with a modern sans-serif to make the page feel editorial, trustworthy, and suitable for a premium makeup showcase.</p>
+                    </div>
+                </article>
+
+                <aside class="story-panel panel" aria-label="Beauty values and highlights">
+                    <img src="images/model-closeup.jpg" alt="Close-up portrait with luminous skin, soft neutral makeup, and a clean beauty aesthetic.">
+                    <ul class="value-list">
+                        <li><strong>Skin-first glow</strong><span>Lightweight essentials designed for healthy-looking luminosity.</span></li>
+                        <li><strong>Clean navigation</strong><span>Simple sections, clear actions, and a focused customer journey.</span></li>
+                        <li><strong>Editorial calm</strong><span>Balanced spacing, soft contrast, and premium visual consistency.</span></li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <!-- =================================================
+             Product cards section
+             ================================================= -->
+        <section class="essentials section" id="essentials" aria-labelledby="essentials-heading">
+            <div class="container">
+                <div class="section-heading-wrap">
+                    <p class="section-tag">Featured essentials</p>
+                    <h2 id="essentials-heading">A curated edit for a radiant everyday routine.</h2>
+                    <p>These product cards simulate a premium cosmetic retail area with clear hierarchy, strong imagery, and concise benefits.</p>
+                </div>
+
+                <div class="card-grid">
+                    <article class="product-card panel">
+                        <img src="images/flatlay-pink.jpg" alt="Pink flat lay arrangement with beauty products, cosmetic tools, and premium packaging.">
+                        <div class="card-content">
+                            <p class="product-label">Complexion</p>
+                            <h3>Dewy Base Set</h3>
+                            <p>Hydrating complexion essentials created for breathable coverage and a fresh skin finish.</p>
+                            <span class="price">$38</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card panel">
+                        <img src="images/products-white.jpg" alt="Assorted makeup products and brushes displayed on a bright white surface.">
+                        <div class="card-content">
+                            <p class="product-label">Cheeks</p>
+                            <h3>Flush &amp; Glow Duo</h3>
+                            <p>Buildable cheek color paired with luminous highlight for effortless everyday definition.</p>
+                            <span class="price">$26</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card panel">
+                        <img src="images/hero-detail.jpg" alt="Curated beauty still life with cosmetics arranged on beige and pink paper.">
+                        <div class="card-content">
+                            <p class="product-label">Eyes</p>
+                            <h3>Soft Definition Edit</h3>
+                            <p>Refined eye and brow essentials for a subtle, polished, and wearable look.</p>
+                            <span class="price">$29</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================
+             Multimedia and details section
+             ================================================= -->
+        <section class="experience section" id="experience" aria-labelledby="experience-heading">
+            <div class="container media-grid">
+                <article class="media-copy panel">
+                    <p class="section-tag">Multimedia experience</p>
+                    <h2 id="experience-heading">Watch, listen, and explore the routine.</h2>
+                    <p>This section satisfies the multimedia requirement by including one local video and one local audio file. Both are presented inside accessible HTML5 media elements with visible captions.</p>
+
+                    <!-- Details element used as another HTML5 interactive feature -->
+                    <details class="faq-box">
+                        <summary>Why this layout suits a beauty brand</summary>
+                        <p>Beauty shoppers respond strongly to soft image-led storytelling, simple navigation, quick product discovery, and reassuring visual consistency. This page combines those elements with clear calls to action and interactive feedback.</p>
+                    </details>
+
+                    <details class="faq-box">
+                        <summary>What makes the design feel more professional</summary>
+                        <p>The design uses larger margins, cleaner grouping, stronger contrast, calmer typography, and more deliberate spacing between sections. These choices make the page look less like a draft and more like a finished commercial-style concept.</p>
+                    </details>
+                </article>
+
+                <div class="media-stack">
+                    <figure class="media-card panel">
+                        <figcaption>Beauty mood video</figcaption>
+                        <video controls playsinline preload="metadata" poster="images/flatlay-pink.jpg" aria-label="Beauty mood video">
+                            <source src="video/beauty-demo-final.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </figure>
+
+                    <figure class="media-card panel">
+                        <figcaption>Studio audio atmosphere</figcaption>
+                        <audio controls preload="metadata" aria-label="Studio audio atmosphere">
+                            <source src="audio/beauty-audio-final.mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================
+             Quiz and contact form section
+             ================================================= -->
+        <section class="discover section" id="discover" aria-labelledby="discover-heading">
+            <div class="container dual-panel">
+                <article class="quiz-panel panel">
+                    <p class="section-tag">Self-correcting quiz</p>
+                    <h2 id="discover-heading">Find your signature glow style</h2>
+                    <p class="panel-intro">Choose the answer that best matches the visual style presented on this page.</p>
+
+                    <form id="quiz-form" class="quiz-form">
+                        <fieldset>
+                            <legend>Which finish best matches the Saie-inspired aesthetic shown on this page?</legend>
+                            <label><input type="radio" name="finish" value="matte-heavy"> Matte-heavy and dramatic</label>
+                            <label><input type="radio" name="finish" value="dewy-light"> Dewy, skin-first, and lightweight</label>
+                            <label><input type="radio" name="finish" value="neon-art"> Neon artistic editorial only</label>
+                        </fieldset>
+                        <button type="submit" class="button button-primary">Check answer</button>
+                        <p id="quiz-feedback" class="feedback" aria-live="polite"></p>
+                    </form>
+                </article>
+
+                <article class="form-panel panel" id="contact">
+                    <p class="section-tag">Self-validating form</p>
+                    <h2>Book a beauty consultation</h2>
+                    <p class="panel-intro">Complete the form below. Required-field errors appear directly on the page, and the email must include both @ and . symbols.</p>
+
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="field-group">
+                            <label for="full-name">Full name <span aria-hidden="true">*</span></label>
+                            <input id="full-name" name="full-name" type="text" placeholder="Enter your full name">
+                            <p class="error-message" id="name-error" aria-live="polite"></p>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="email">Email address <span aria-hidden="true">*</span></label>
+                            <input id="email" name="email" type="email" placeholder="you@example.com">
+                            <p class="error-message" id="email-error" aria-live="polite"></p>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="service">Preferred service</label>
+                            <select id="service" name="service">
+                                <option value="">Choose one</option>
+                                <option value="glow-routine">Glow routine consultation</option>
+                                <option value="shade-match">Shade matching session</option>
+                                <option value="product-edit">Curated product edit</option>
+                            </select>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about the look you want."></textarea>
+                        </div>
+
+                        <button type="submit" class="button button-primary">Submit request</button>
+                        <p id="form-success" class="success-message" aria-live="polite"></p>
+                    </form>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================
+         Footer
+         ===================================================== -->
+    <footer class="site-footer">
+        <div class="container footer-wrap">
+            <p>&copy; 2026 Saie Studio. Created as a one-page WM6004 website authoring project inspired by clean beauty art direction.</p>
+            <a href="#top">Back to top</a>
+        </div>
+    </footer>
+
+    <!-- =====================================================
+         Single external JavaScript file
+         ===================================================== -->
+    <script src="script.js"></script>
+</body>
+</html>
